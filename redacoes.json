@@ -1,0 +1,78 @@
+[
+
+  {
+    "frases": [
+      "O estigma associado às doenças mentais na sociedade brasileira",
+      "A saúde mental no Brasil ainda é cercada de preconceitos e desinformação.",
+      "Embora o debate tenha avançado, o estigma associado aos transtornos psíquicos persiste na sociedade.",
+      "Muitas vezes, quem sofre com essas condições é visto como fraco ou incapaz.",
+      "Essa visão distorcida dificulta a busca por tratamento e agrava o isolamento social.",
+      "Um dos principais fatores para esse cenário é a falta de educação sobre o tema.",
+      "A mídia, por vezes, reforça estereótipos ao associar doenças mentais à violência ou à loucura.",
+      "Além disso, o ambiente de trabalho costuma ser hostil para quem precisa de apoio psicológico.",
+      "O medo da demissão ou do julgamento faz com que muitos escondam seu sofrimento.",
+      "No entanto, a negligência com a saúde mental gera custos altos para o sistema público e para a economia.",
+      "É fundamental compreender que transtornos mentais são doenças como quaisquer outras e exigem tratamento adequado.",
+      "Para combater o estigma, é necessário promover campanhas de conscientização nas escolas e empresas.",
+      "O Estado deve garantir acesso facilitado a psicólogos e psiquiatras no sistema único de saúde.",
+      "A sociedade, por sua vez, precisa acolher e não julgar quem enfrenta esses desafios.",
+      "Normalizar o cuidado com a mente é um passo essencial para o bem-estar coletivo.",
+      "Portanto, superar o estigma exige informação, empatia e políticas públicas eficientes.",
+      "Somente assim será possível construir uma sociedade mais saudável e inclusiva para todos."
+    ]
+    ,
+    "secoes": {
+      "introducao": [1, 4],
+      "desenvolvimento": [5, 10],
+      "conclusao": [11, 16]
+    }
+  },
+  
+  {
+    "frases": [
+      "Desafios para a valorização de comunidades e povos tradicionais no Brasil",
+      "A Constituição Federal de 1988 reconhece a importância das comunidades tradicionais para a identidade cultural brasileira.",
+      "No entanto, grupos como indígenas, quilombolas e ribeirinhos enfrentam sérios obstáculos para a manutenção de seus modos de vida.",
+      "A desvalorização desses povos evidencia um cenário de negligência estatal e pressão econômica sobre seus territórios.",
+      "Em primeiro lugar, a disputa pela terra representa um dos maiores desafios para essas comunidades.",
+      "O avanço do agronegócio e da mineração ilegal invade áreas protegidas, gerando conflitos violentos e degradação ambiental.",
+      "Sem a garantia de seu espaço físico, a sobrevivência cultural e material desses grupos fica comprometida.",
+      "Além disso, existe uma visão preconceituosa que marginaliza os saberes tradicionais, considerando-os atrasados em relação à modernidade.",
+      "Essa mentalidade ignora a contribuição fundamental desses povos para a preservação da biodiversidade e o equilíbrio ecológico.",
+      "O apagamento histórico e a falta de representatividade política também dificultam a defesa de seus direitos básicos.",
+      "Portanto, é urgente que o Estado brasileiro adote medidas efetivas para proteger as comunidades tradicionais.",
+      "Cabe ao governo intensificar a fiscalização e acelerar a demarcação de terras, garantindo a segurança desses povos.",
+      "Ademais, é necessário promover a educação intercultural que valorize a história e os conhecimentos tradicionais nas escolas.",
+      "Somente com respeito e proteção integral será possível construir um país que verdadeiramente honre sua diversidade étnica e cultural."
+    ],
+    "secoes": {
+      "introducao": [1, 3],
+      "desenvolvimento": [4, 9],
+      "conclusao": [10, 13]
+    }
+  }
+  ,
+  {
+    "frases": [
+      "Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil",
+      "Historicamente, o papel do cuidado foi socialmente atribuído à mulher, visto muitas vezes como obrigação natural e não como trabalho.",
+      "Entretanto, essa atividade invisível é essencial para o funcionamento da sociedade e a sustentação da economia.",
+      "A falta de reconhecimento desse labor perpetua a desigualdade de gênero e sobrecarrega a população feminina.",
+      "Em primeiro lugar, a divisão sexual do trabalho reforça a ideia de que tarefas domésticas são deveres exclusivamente femininos.",
+      "Essa construção cultural limita as oportunidades profissionais das mulheres e compromete sua autonomia econômica.",
+      "Além disso, o envelhecimento populacional aumenta a demanda por cuidados, recaindo desproporcionalmente sobre familiares mulheres.",
+      "Sem políticas públicas que socializem essa responsabilidade, elas enfrentam exaustão física e emocional, a chamada dupla jornada.",
+      "A ausência de remuneração ou seguridade social para esse trabalho deixa muitas mulheres vulneráveis, especialmente na velhice.",
+      "A socióloga Heleieth Saffioti destaca como o patriarcado se apropria do trabalho não pago das mulheres para sustentar o sistema.",
+      "Portanto, enfrentar a invisibilidade do trabalho de cuidado exige mudanças estruturais na sociedade brasileira.",
+      "O Estado deve implementar políticas públicas, como mais creches e apoio a idosos, para compartilhar essa responsabilidade.",
+      "Ademais, são necessárias campanhas educativas que desconstruam estereótipos de gênero quanto ao trabalho doméstico.",
+      "Somente reconhecendo e valorizando a economia do cuidado será possível alcançar uma verdadeira equidade de gênero no Brasil."
+    ],
+    "secoes": {
+      "introducao": [1, 3],
+      "desenvolvimento": [4, 9],
+      "conclusao": [10, 13]
+    }
+  }
+]

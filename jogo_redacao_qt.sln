@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "jogo_redacao_qt", "jogo_redacao_qt\jogo_redacao_qt.csproj", "{7092A0E3-C439-0200-7E2F-93DC3FC6BDCA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "jogo_redacao_qt (1)", "jogo_redacao_qt (1)", "{D844DE8A-2116-4BA2-417C-CDD6E25C87CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeuAppWeb", "jogo_redacao_qt\MeuAppWeb\MeuAppWeb.csproj", "{F3C18D5B-7ECE-2C73-DE43-C46A045B484E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7092A0E3-C439-0200-7E2F-93DC3FC6BDCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7092A0E3-C439-0200-7E2F-93DC3FC6BDCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7092A0E3-C439-0200-7E2F-93DC3FC6BDCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7092A0E3-C439-0200-7E2F-93DC3FC6BDCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3C18D5B-7ECE-2C73-DE43-C46A045B484E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3C18D5B-7ECE-2C73-DE43-C46A045B484E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3C18D5B-7ECE-2C73-DE43-C46A045B484E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3C18D5B-7ECE-2C73-DE43-C46A045B484E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F3C18D5B-7ECE-2C73-DE43-C46A045B484E} = {D844DE8A-2116-4BA2-417C-CDD6E25C87CF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97605499-BA03-4274-836C-A3443834A5AD}
+	EndGlobalSection
+EndGlobal
